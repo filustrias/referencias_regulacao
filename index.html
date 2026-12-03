@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Análise do Programa Nacional de Referência e Contrarreferência</title>
+<style>
+  :root{
+    --bg:#f7f6f3; --surface:#ffffff; --ink:#1f2933; --muted:#5f6b76;
+    --line:#e2e0da; --accent:#1f4e5f; --accent-soft:#e6eef0; --warn:#8a5a14; --warn-soft:#f6eedf;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+  header.top{background:var(--surface);border-bottom:1px solid var(--line)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .brand{padding:22px 0 14px}
+  .brand .kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .brand h1{font-size:22px;font-weight:600;margin:4px 0 0;line-height:1.3}
+  nav.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+  nav.tabs a{flex:0 0 auto;padding:10px 14px;color:var(--muted);text-decoration:none;font-size:14.5px;border-bottom:3px solid transparent;white-space:nowrap}
+  nav.tabs a:hover{color:var(--ink)}
+  nav.tabs a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+  main.wrap{padding-top:28px;padding-bottom:64px}
+  .layout{display:grid;grid-template-columns:220px 1fr;gap:32px}
+  nav.subtabs{position:sticky;top:16px;align-self:start;display:flex;flex-direction:column;gap:2px}
+  nav.subtabs a{padding:8px 12px;border-radius:6px;color:var(--muted);text-decoration:none;font-size:14px;border-left:3px solid transparent}
+  nav.subtabs a:hover{background:var(--surface);color:var(--ink)}
+  nav.subtabs a[aria-current="true"]{background:var(--surface);color:var(--accent);border-left-color:var(--accent);font-weight:600}
+  article{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px 32px;min-height:320px}
+  article h2{font-size:20px;margin:0 0 4px;font-weight:600}
+  article .lead{color:var(--muted);margin:0 0 20px}
+  article h3{font-size:16px;margin:24px 0 8px;font-weight:600}
+  article p,article li{max-width:72ch}
+  .ref{font-size:12.5px;color:var(--accent);background:var(--accent-soft);padding:1px 6px;border-radius:4px;white-space:nowrap}
+  .placeholder{border:1px dashed var(--line);border-radius:6px;padding:14px 16px;color:var(--muted);font-size:14px;margin-top:20px}
+  .note{background:var(--warn-soft);border-left:3px solid var(--warn);padding:10px 14px;border-radius:4px;font-size:14.5px;margin:16px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;margin:12px 0}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+  section.page,div.sub{display:none}
+  section.page.active,div.sub.active{display:block}
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:16px 0 32px}
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr;gap:16px}
+    nav.subtabs{position:static;flex-direction:row;overflow-x:auto}
+    nav.subtabs a{border-left:0;border-bottom:3px solid transparent;white-space:nowrap}
+    nav.subtabs a[aria-current="true"]{border-bottom-color:var(--accent)}
+    article{padding:20px}
+  }
+  @media print{
+    header.top nav, nav.subtabs{display:none}
+    section.page, div.sub{display:block !important}
+    .layout{display:block}
+    article{border:0;padding:0}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="kicker">Parecer técnico · versão de trabalho</div>
+      <h1>Programa Nacional de Referência e Contrarreferência (PNRCR) — análise e caminhos</h1>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="Secções"></nav>
+  </div>
+</header>
+
+<main class="wrap" id="content">
+
+  <!-- 1. NOTA DE ABERTURA -->
+  <section class="page" id="abertura" data-title="Nota de abertura">
+    <div class="sub" id="abertura-proposito" data-title="Propósito">
+      <h2>Propósito desta análise</h2>
+      <p class="lead">O que se analisou e com que objectivo.</p>
+      <p>Esta análise incide sobre o documento <em>Programa Nacional de Referência e Contrarreferência (PNRCR)</em>, da Direcção Nacional dos Hospitais do Ministério da Saúde, versão 001/2025. O propósito é contribuir para que o programa seja aplicável no primeiro nível de atenção, onde a maior parte das referências tem origem.</p>
+      <p>Para cada aspecto analisado apresenta-se o que está escrito, a página onde consta, a razão pela qual se considera adequado ou insuficiente e o caminho proposto.</p>
+      <div class="placeholder">Texto da nota de abertura a completar.</div>
+    </div>
+    <div class="sub" id="abertura-documento" data-title="Documento analisado">
+      <h2>Documento analisado</h2>
+      <table>
+        <tr><th>Campo</th><th>Conteúdo</th></tr>
+        <tr><td>Título</td><td>Programa Nacional de Referência e Contrarreferência (PNRCR)</td></tr>
+        <tr><td>Entidade</td><td>MINSA — Direcção Nacional dos Hospitais</td></tr>
+        <tr><td>Tipo (cabeçalho)</td><td>Protocolo clínico <span class="ref">p. i</span></td></tr>
+        <tr><td>Versão / emissão</td><td>001/2025 · 22.08.2025 · capa datada de Outubro de 2025 <span class="ref">capa; p. i</span></td></tr>
+        <tr><td>Próxima revisão</td><td>Julho de 2028 <span class="ref">p. i</span></td></tr>
+        <tr><td>Extensão</td><td>Corpo normativo p. 5–17; anexos p. 18–30</td></tr>
+      </table>
+    </div>
+    <div class="sub" id="abertura-metodo" data-title="Como foi feita a leitura">
+      <h2>Como foi feita a leitura</h2>
+      <p>Leitura integral do documento, secção a secção, com registo da página de cada observação. As páginas indicadas correspondem à numeração impressa no rodapé do documento.</p>
+      <div class="placeholder">Descrição do método a completar.</div>
+    </div>
+  </section>
+
+  <!-- 2. ANÁLISE DO DOCUMENTO -->
+  <section class="page" id="analise" data-title="Análise do documento">
+    <div class="sub" id="analise-mapa" data-title="Estrutura do documento">
+      <h2>Estrutura do documento</h2>
+      <p class="lead">O que cada secção contém.</p>
+      <table>
+        <tr><th>Secção</th><th>Página</th></tr>
+        <tr><td>1–4. Objectivo, justificativa, princípios, definições</td><td>5–6</td></tr>
+        <tr><td>5. Organização por níveis de atenção</td><td>6</td></tr>
+        <tr><td>6. Indicações de referência (gerais)</td><td>6</td></tr>
+        <tr><td>7. Critérios específicos por programa</td><td>7–8</td></tr>
+        <tr><td>8. Processo de referência</td><td>8–9</td></tr>
+        <tr><td>9–11. Documentação, comunicação e transporte, responsabilidades</td><td>9–10</td></tr>
+        <tr><td>12. Indicadores, metas e monitorização</td><td>10–11</td></tr>
+        <tr><td>13–15. Capacitação, ética, implementação</td><td>11</td></tr>
+        <tr><td>16. Recursos e serviços por nível</td><td>12–16</td></tr>
+        <tr><td>17–18. Formação e avaliação; bibliografia</td><td>16–18</td></tr>
+        <tr><td>Anexos: quadro-resumo, FNR, FCR, fluxogramas, contactos</td><td>18–30</td></tr>
+      </table>
+    </div>
+    <div class="sub" id="analise-virtudes" data-title="Aspectos adequados">
+      <h2>Aspectos adequados</h2>
+      <ul>
+        <li>Existência de uma norma nacional única para a referência e a contrarreferência.</li>
+        <li>Princípios orientadores bem escolhidos <span class="ref">p. 5</span>.</li>
+        <li>Lista de verificação de transferência segura e Centro de Regulação <span class="ref">p. 10</span>.</li>
+        <li>Previsão de integração no sistema de informação (DHIS2) <span class="ref">p. 9</span>.</li>
+        <li>Implementação faseada com piloto <span class="ref">p. 11</span>.</li>
+      </ul>
+      <div class="placeholder">Lista a rever e completar.</div>
+    </div>
+    <div class="sub" id="analise-fragilidades" data-title="Fragilidades">
+      <h2>Fragilidades</h2>
+      <ol>
+        <li>Critérios clínicos partem de diagnósticos e não de quadros sindrómicos; ausência de escala de prioridade <span class="ref">p. 8</span>.</li>
+        <li>Carteira de serviços normativa e não real; nível secundário e terciário com a mesma lista; serviços inexistentes no país <span class="ref">p. 14–16</span>.</li>
+        <li>Modelo centrado na transferência hospitalar de urgência; referência ambulatória electiva quase ausente <span class="ref">p. 22–29</span>.</li>
+        <li>Indicadores genéricos, sem linha de base e sem condições sensíveis aos cuidados primários <span class="ref">p. 10–11</span>.</li>
+        <li>Capacitação sem relação com o que é referenciado; fundamentação bibliográfica frágil <span class="ref">p. 11; 16–18</span>.</li>
+      </ol>
+      <div class="placeholder">Desenvolvimento de cada fragilidade a completar.</div>
+    </div>
+    <div class="sub" id="analise-correccoes" data-title="Correcções pontuais">
+      <h2>Correcções pontuais</h2>
+      <table>
+        <tr><th>Página</th><th>Observação</th></tr>
+        <tr><td>6–7</td><td>O hospital municipal pertence ao 1.º nível, mas é dado como exemplo de referência vertical a partir do centro de saúde.</td></tr>
+        <tr><td>9</td><td>Remissão para as indicações "no ponto 5"; as indicações estão no ponto 6.</td></tr>
+        <tr><td>15–16</td><td>Termo "diálise-intrauterina".</td></tr>
+        <tr><td>24; 27</td><td>Ano 2026 impresso nos formulários.</td></tr>
+        <tr><td>28–29</td><td>Fluxogramas citam como fonte o "ponto 7, pág. 7"; o processo é o ponto 8, p. 8.</td></tr>
+      </table>
+      <div class="placeholder">Tabela a completar.</div>
+    </div>
+  </section>
+
+  <!-- 3. CRITÉRIOS CLÍNICOS -->
+  <section class="page" id="criterios" data-title="Critérios clínicos">
+    <div class="sub" id="criterios-problema" data-title="O problema">
+      <h2>Critérios clínicos devem ser definidos, e não diagnósticos</h2>
+      <p class="lead">Quem refere vê sinais e sintomas; o diagnóstico nem sempre está estabelecido no momento do pedido.</p>
+      <p>A secção 7 <span class="ref">p. 8</span> lista sobretudo diagnósticos já definidos — malária grave, desnutrição grave com complicações, TB resistente, falência terapêutica em VIH — o que pressupõe que todos os profissionais do nível de origem os sabem identificar e dispõem dos exames necessários.</p>
+      <div class="placeholder">Classificação dos critérios actuais (sindrómicos, diagnósticos, vagos) a completar.</div>
+    </div>
+    <div class="sub" id="criterios-csp" data-title="Condições sensíveis aos CSP">
+      <h2>Condições sensíveis aos cuidados de saúde primários</h2>
+      <p class="lead">Eixo proposto para organizar critérios, prioridades, indicadores e capacitação.</p>
+      <div class="placeholder">Conteúdo a completar.</div>
+    </div>
+    <div class="sub" id="criterios-prioridade" data-title="Escala de prioridade">
+      <h2>Escala de prioridade</h2>
+      <table>
+        <tr><th>Nível</th><th>Significado</th></tr>
+        <tr><td>Emergente</td><td>Transferência imediata, com estabilização e transporte regulado</td></tr>
+        <tr><td>Urgente</td><td>Avaliação no nível receptor em horas ou poucos dias</td></tr>
+        <tr><td>Electiva</td><td>Consulta programada, com prazo máximo definido por condição</td></tr>
+        <tr><td>Resolver nos CSP</td><td>Sem referência; apoio por teleconsulta ou discussão de caso</td></tr>
+      </table>
+      <div class="placeholder">Prazos por nível e por condição a completar.</div>
+    </div>
+    <div class="sub" id="criterios-exemplo" data-title="Exemplo trabalhado">
+      <h2>Exemplo trabalhado</h2>
+      <div class="placeholder">Exemplo a definir e completar.</div>
+    </div>
+  </section>
+
+  <!-- 4. GUIAS DE REFERÊNCIA -->
+  <section class="page" id="guias" data-title="Guias de referência">
+    <div class="sub" id="guias-conteudo" data-title="O que a guia deve conter">
+      <h2>Guias ou critérios de referência</h2>
+      <p class="lead">Campos mínimos não bastam: a guia deve especificar o que precisa de estar descrito para que o encaminhamento seja apropriado.</p>
+      <div class="placeholder">Conteúdo a completar.</div>
+    </div>
+    <div class="sub" id="guias-formularios" data-title="Formulários actuais">
+      <h2>Formulários actuais (FNR e FCR)</h2>
+      <ul>
+        <li>A secção 9 exige "motivo e urgência" e "alergias" <span class="ref">p. 9</span>; o formulário não tem esses campos <span class="ref">p. 22–23</span>.</li>
+        <li>O FNR está desenhado para a transferência de doente internado <span class="ref">p. 22</span>.</li>
+      </ul>
+      <div class="placeholder">Análise a completar.</div>
+    </div>
+    <div class="sub" id="guias-proposta" data-title="Proposta">
+      <h2>Proposta</h2>
+      <div class="placeholder">Conteúdo a completar.</div>
+    </div>
+  </section>
+
+  <!-- 5. SISTEMA DE INFORMAÇÃO -->
+  <section class="page" id="sistema" data-title="Sistema de informação">
+    <div class="sub" id="sistema-actuais" data-title="Indicadores actuais">
+      <h2>Indicadores actuais</h2>
+      <p>O documento propõe sete indicadores, todos de processo e sem linha de base <span class="ref">p. 10–11</span>.</p>
+      <div class="placeholder">Análise a completar.</div>
+    </div>
+    <div class="sub" id="sistema-propostos" data-title="Indicadores propostos">
+      <h2>Indicadores propostos</h2>
+      <div class="placeholder">Conteúdo a completar.</div>
+    </div>
+    <div class="sub" id="sistema-registo" data-title="Registo e DHIS2">
+      <h2>Registo e DHIS2</h2>
+      <div class="placeholder">Conteúdo a completar.</div>
+    </div>
+  </section>
+
+  <!-- 6. OUTROS CENÁRIOS -->
+  <section class="page" id="cenarios" data-title="Outros cenários">
+    <div class="sub" id="cenarios-exemplos" data-title="Experiências">
+      <h2>Exemplos de outros cenários</h2>
+      <div class="placeholder">Conteúdo a completar.</div>
+    </div>
+    <div class="sub" id="cenarios-licoes" data-title="Lições para Angola">
+      <h2>Lições para Angola</h2>
+      <div class="placeholder">Conteúdo a completar.</div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Documento de trabalho · As páginas indicadas referem-se à numeração impressa no rodapé do PNRCR, versão 001/2025.</div>
+</footer>
+
+<script>
+(function(){
+  var pages = Array.prototype.slice.call(document.querySelectorAll('section.page'));
+  var tabs = document.getElementById('tabs');
+
+  // Build the page layout (sub-navigation + article) for each section
+  pages.forEach(function(page){
+    var subs = Array.prototype.slice.call(page.querySelectorAll('div.sub'));
+    var layout = document.createElement('div'); layout.className = 'layout';
+    var subnav = document.createElement('nav'); subnav.className = 'subtabs';
+    subnav.setAttribute('aria-label', page.dataset.title);
+    var article = document.createElement('article');
+    subs.forEach(function(sub){
+      var a = document.createElement('a');
+      a.href = '#' + sub.id; a.textContent = sub.dataset.title; a.dataset.sub = sub.id;
+      subnav.appendChild(a); article.appendChild(sub);
+    });
+    layout.appendChild(subnav); layout.appendChild(article);
+    page.appendChild(layout);
+
+    var t = document.createElement('a');
+    t.href = '#' + subs[0].id; t.textContent = page.dataset.title; t.dataset.page = page.id;
+    tabs.appendChild(t);
+  });
+
+  function show(){
+    var id = decodeURIComponent(location.hash.slice(1));
+    var sub = id && document.getElementById(id);
+    if (!sub || !sub.classList.contains('sub')) {
+      var pg = id && document.getElementById(id);
+      sub = (pg && pg.classList.contains('page')) ? pg.querySelector('div.sub') : document.querySelector('div.sub');
+    }
+    var page = sub.closest('section.page');
+    pages.forEach(function(p){ p.classList.toggle('active', p === page); });
+    page.querySelectorAll('div.sub').forEach(function(s){ s.classList.toggle('active', s === sub); });
+    tabs.querySelectorAll('a').forEach(function(a){
+      if (a.dataset.page === page.id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    });
+    page.querySelectorAll('nav.subtabs a').forEach(function(a){
+      if (a.dataset.sub === sub.id) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+</body>
+</html>
